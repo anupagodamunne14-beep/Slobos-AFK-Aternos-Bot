@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "MilkDogs.aternos.me:62142",
+    "port": 62142,
     "version": "",
     "try-creative": false
   },
